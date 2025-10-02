@@ -1,0 +1,100 @@
+/* Wrapper for subtle background and padding */
+.story-wrapper {
+  background: linear-gradient(160deg, #fdf6f0, #f0f7ff);
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Story container styling */
+.story-container {
+  max-width: 800px;
+  background: #ffffffee; /* semi-transparent white */
+  padding: 40px 35px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.8;
+  color: #333;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative floating shapes */
+.story-container::before {
+  content: '';
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: #ffcc80;
+  border-radius: 50%;
+  top: -50px;
+  left: -50px;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+.story-container::after {
+  content: '';
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: #80d4ff;
+  border-radius: 50%;
+  bottom: -40px;
+  right: -40px;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+/* Titles styling */
+.story-title {
+  font-size: 2.2rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: 700;
+  border-bottom: 3px solid #2196f3;
+  padding-bottom: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Paragraph styling */
+.story-container p {
+  font-size: 1.15rem;
+  margin-bottom: 25px;
+  text-align: justify;
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .story-container {
+    padding: 30px 20px;
+  }
+
+  .story-title {
+    font-size: 1.9rem;
+  }
+
+  .story-container p {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .story-container {
+    padding: 25px 15px;
+  }
+
+  .story-title {
+    font-size: 1.7rem;
+  }
+
+  .story-container p {
+    font-size: 1rem;
+  }
+}

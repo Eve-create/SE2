@@ -1,0 +1,36 @@
+.search-box {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  width: 100%;
+  padding: 8px 15px;
+  gap: 10px;
+  position: relative; /* needed for the search icon */
+}
+
+.search-input {
+  flex: 1;
+  width: 100%;
+  max-width: 600px;                    
+  min-width: 180px;                    
+  padding: 10px 40px 10px 15px; /* extra right padding for search icon */
+  font-size: clamp(14px, 2vw, 18px);   
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.search-icon {
+  position: absolute;
+  right: 15px; /* inside input */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: clamp(18px, 2.5vw, 28px); 
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .search-input {
+    max-width: 90%;   
+  }
+}

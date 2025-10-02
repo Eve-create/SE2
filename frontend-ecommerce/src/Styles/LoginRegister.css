@@ -1,0 +1,152 @@
+.body-page {
+    font-family: 'Poppins', sans-serif;
+    background: #fcf4fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.content {
+    display: flex; 
+    flex-direction: row; 
+    background-color: #fff;
+    border-radius: 40px;
+    position: relative;
+    overflow: hidden;
+    width: 60vw;
+    min-height: 480px;
+    min-width: 50%;
+}
+
+.col-md-6 {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.col-md-6 input {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.content button {
+    background-color: #6834e2;
+    color: #fff;
+    padding: 12px 18px;
+    border: 1px solid transparent;
+    border-color: #fff;
+    border-radius: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: #5523ca;
+    cursor: pointer;
+}
+
+.header-text h1 {
+    color: #6834e2;
+}
+
+.right-box {
+    padding: 40px 40px 40px 40px; 
+}
+
+.switch-content {
+    position: absolute;
+    top: 0;
+    right: 50%;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    transition: all 0.6s ease-in-out;
+    border-radius: 0 60px 60px 0;
+    z-index: 1000;
+}
+
+.content.active .switch-content {
+    transform: translateX(100%);
+    border-radius: 60px 0 0 60px;
+}
+
+.switch {
+    background-color: #6834e2;
+    height: 100%;
+    color: #fff;
+    position: relative;
+    left: -100%;
+    width: 200%;
+    transform: translateX(0);
+    transition: all 0.6s ease-in-out;
+}
+
+.content.active .switch {
+    transform: translateX(50%);
+}
+
+.switch-panel {
+    position: absolute;
+    width: 44%; 
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 30px;
+    text-align: center;
+    top: 0;
+    transform: translateX(0);
+    transition: all 0.6s ease-in-out;
+}
+
+.switch-left {
+    transform: translateX(-200%);
+}
+
+.content.active .switch-left {
+    transform: translateX(0);
+}
+
+.switch-right {
+    right: 0;
+    transform: translateX(0);
+}
+
+.content.active .switch-right {
+    transform: translateX(200%);
+}
+
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #6834e2;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 2000;
+    animation: slideIn 0.1s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
